@@ -1,5 +1,3 @@
-# Prepare PS2 controller connector:
-
 ### Removing the plug:
 
 The plug from the controller must be removed from the housing. The easiest method I found: you clamp the housing on the long side in a vise. You have to exert some pressure on the housing. Then you push the plug back and forth at 90° to the clamping direction. The retaining lugs should detach easily and you can remove the plug without damaging it.
