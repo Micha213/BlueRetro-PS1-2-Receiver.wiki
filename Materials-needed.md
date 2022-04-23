@@ -1,5 +1,3 @@
-# Materials needed:
-
 For the PS1/2 BlueRetro receiver you need the following things:
 
 * Blue Retro PS1/2 PCB - see how to order PCB *link*
