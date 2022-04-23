@@ -1,5 +1,3 @@
-# How to order PCB:
-
 You have two options to order the PCB. As an unpopulated PCB or as a partially populated PCB.
 
 The unpopulated PCB is the cheapest option. For this (of course) all components have to be assembled by yourself. On the board I use 0805 as well as 0603 components. The 0603 components are already very small, but should still be easy to solder by hand.
