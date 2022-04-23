@@ -1,0 +1,9 @@
+Equip PCB:
+
+If you ordered the circuit board with the assembly service, the small components are already soldered. Otherwise the LDO and the 0805 and 0603 have to be soldered by hand. The 0603 components are quite small, but can still be easily soldered by hand.
+Simply tin a pad on one side, heat the tinned pad with the soldering iron and push the component into the molten solder with tweezers. Then solder the other side. If necessary, solder the first pad again.
+
+Proceed in the same way to solder the ESP32 module. Tin one single pad first. Put on the ESP32 module and melt the tinned pad. If the ESP32 module is straight, the remaining contacts can be soldered.
+With some flux (I use a paste) the contacts can be easily soldered without bridges.
+
+The THT button (BOOT) and the two 3mm LEDs shouldn't cause any problems. The legs of the LEDs can be bent by 90° quite close to the housing. Observe polarity! Make sure the button and LEDs are soldered straight and flat to the board so the front panel will fit.
