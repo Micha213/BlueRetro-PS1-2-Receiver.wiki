@@ -1,5 +1,3 @@
-# PCB front panel:
-
 The front panel for the case is part of the circuit board. This needs to be cut off the circuit board.
 The circuit board is very easy to cut through with a Dremel and a cut-off wheel at the three connection points.
 
