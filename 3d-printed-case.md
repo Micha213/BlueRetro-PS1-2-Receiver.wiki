@@ -1,4 +1,4 @@
-#3d printed case:
+# 3d printed case:
 
 I printed the case in 0.2mm layer height.
 
