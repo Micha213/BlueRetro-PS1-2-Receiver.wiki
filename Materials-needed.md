@@ -13,6 +13,7 @@ For the PS1/2 BlueRetro receiver you need the following things:
 This is the list of components required for the PCB.
 If you ordered the boards without assembly, you need all the components.
 If you have had the boards assembled by JLCPCB, you do not have to order the components marked with PCB Assembly.
+For the LED you can use a resistor (R3, 4) between 1K and 5K. I use a 4.7K so the LEDs aren't too bright.
 
 ### BOM:
 
