@@ -6,6 +6,8 @@ I also prepared the board so that it can be partially assembled by JLCPCB. This 
 The service is not that expensive either.
 
 
+***
+
 ### Order unpopulated circuit board:
 
 The circuit board can of course be ordered from the manufacturer of your choice. In this example I use JLCPCB.
@@ -21,6 +23,9 @@ You can choose the color of the PCB. I recommend black.
 Click on “add to cart” and complete the order.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/How%20to%20order%20PCB/pcb1.png)
+
+
+***
 
 
 ### Order board with partial assembly:
