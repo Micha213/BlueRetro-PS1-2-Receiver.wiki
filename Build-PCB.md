@@ -1,3 +1,5 @@
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Build%20PCB/pcb3d.png)
+
 If you ordered the circuit board with the assembly service, the small components are already soldered. Otherwise the LDO and the 0805 and 0603 have to be soldered by hand. The 0603 components are quite small, but can still be easily soldered by hand.
 Simply tin a pad on one side, heat the tinned pad with the soldering iron and push the component into the molten solder with tweezers. Then solder the other side. If necessary, solder the first pad again.
 
