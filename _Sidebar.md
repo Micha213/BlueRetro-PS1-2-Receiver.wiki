@@ -1,1 +1,1 @@
-# BlueRetro PS1/2 Receiver
+# BlueRetro PS1/2 Receiver Wiki
