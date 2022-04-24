@@ -4,4 +4,4 @@ Simply tin a pad on one side, heat the tinned pad with the soldering iron and pu
 Proceed in the same way to solder the ESP32 module. Tin one single pad first. Put on the ESP32 module and melt the tinned pad. If the ESP32 module is straight, the remaining contacts can be soldered.
 With some flux (I use a paste) the contacts can be easily soldered without bridges.
 
-The THT button (BOOT) and the two 3mm LEDs shouldn't cause any problems. The legs of the LEDs can be bent by 90° quite close to the housing. Observe polarity! Make sure the button and LEDs are soldered straight and flat to the board so the front panel will fit.
+The THT button (BOOT), the SMD button (EN) and the two 3mm LEDs shouldn't cause any problems. The legs of the LEDs can be bent by 90° quite close to the housing. Observe polarity! Make sure the button and LEDs are soldered straight and flat to the board so the front panel will fit.
