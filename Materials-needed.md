@@ -32,6 +32,9 @@ EN | 3x4mm Tactile Push Button | SMD 2 Pin | 1 | no | [*link*](https://de.aliexp
 BOOT | 4,5x4,5x7mm right angle Push Button | THT 3 PIN | 1 | no | [*link*](https://de.aliexpress.com/item/1005003664815627.html?spm=a2g0o.cart.0.0.11273c00J3IevE&mp=1&gatewayAdapt=glo2deu)
 
 
+***
+
+
 ### Why the plug from an original PS2 controller?
 ### Why not a cheap cable extension from Aliexpress? Why not XY 3-party controllers?
 
