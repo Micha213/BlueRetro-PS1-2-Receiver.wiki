@@ -6,6 +6,6 @@
 * [**PCB front panel**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/PCB-front-panel)
 * [**Equip PCB**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Equip-PCB)
 * [**Flash PCB**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Flash-PCB)
-* [**Prepare PS2 controller connector**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Prepare-PS2-controller-connector)
+* [**Prepare PS2 controller plug**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Prepare-PS2-controller-plug)
 * [**3d printed case**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/3d-printed-case)
 * [**Assembly**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Assembly)
