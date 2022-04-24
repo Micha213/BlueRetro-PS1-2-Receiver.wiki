@@ -18,7 +18,7 @@ If you have had the boards assembled by JLCPCB, you do not have to order the com
 
 Designation|Component|Footprint|Quantities|PCB Assembly|Link
 -----------|---------|---------|----------|------------|----
-U1 | ESP32-WROOM-32 | - | 1 | no | [*link*](https://lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-WROOM-32E-4MB_C701341.html)
+U1 | ESP32-WROOM-32 | SMD38 | 1 | no | [*link*](https://lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-WROOM-32E-4MB_C701341.html)
 U2 | LDO 1117-3.3V | SOT-223 | 1 | yes | [*link*](https://lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.html)
 C1, 2 | Ceramic Cap 10µF/16V | 0805 | 2 | yes | *link*
 C3 | Ceramic Cap 0.1µF | 0805 | 1 | yes | *link*
