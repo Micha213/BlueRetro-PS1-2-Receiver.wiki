@@ -20,9 +20,9 @@ Designation|Component|Footprint|Quantities|PCB Assembly|Link
 -----------|---------|---------|----------|------------|----
 U1 | ESP32-WROOM-32 | SMD38 | 1 | no | [*link*](https://lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-WROOM-32E-4MB_C701341.html)
 U2 | LDO 1117-3.3V | SOT-223 | 1 | yes | [*link*](https://lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.html)
-C1, 2 | Ceramic Cap 10µF/16V | 0805 | 2 | yes | *link*
-C3 | Ceramic Cap 0.1µF | 0805 | 1 | yes | *link*
-C4, 5 | Ceramic Cap 1nF | 0603 | 1 | yes | *link*
+C1, 2 | Ceramic Cap 10µF/16V | 0805 | 2 | yes | [*link*](https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics-GRM21BR61H106KE43L_C440198.html)
+C3 | Ceramic Cap 0.1µF | 0805 | 1 | yes | [*link*](https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0805KRX7R9BB104_C49678.html)
+C4, 5 | Ceramic Cap 1nF | 0603 | 1 | yes | [*link*](https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL10B102KB8NNNC_C1588.html)
 R1, 2 | Resistor 10K | 0603 | 2 | yes | [*link*](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.html)
 R3, 4 | Resistor between 1-5K | 0603 | 2 | yes | [*link*](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.html)
 red | LED red diffuse 3mm | THT | 1 | no | [*link*](https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_XINGLIGHT-XL-304SURD_C2895471.html)
@@ -31,8 +31,8 @@ EN | 3x4mm Tactile Push Button | SMD 2 Pin | 1 | no | [*link*](https://de.aliexp
 BOOT | 4,5x4,5x7mm right angle Push Button | THT 3 PIN | 1 | no | [*link*](https://de.aliexpress.com/item/1005003664815627.html?spm=a2g0o.cart.0.0.11273c00J3IevE&mp=1&gatewayAdapt=glo2deu)
 
 
-Why the plug from an original PS2 controller?
-Why not a cheap cable extension from Aliexpress? Why not XY 3-party controllers?
+### Why the plug from an original PS2 controller?
+### Why not a cheap cable extension from Aliexpress? Why not XY 3-party controllers?
 
 Of course, early on I thought about using cheap controller extension cables for the receiver. So I got a few. Unfortunately, the quality of the plugs is rather poor. In addition, the way the plug is mechanically held in the plug housing is completely different and the housing has to be adapted for this. This cannot be implemented stably and reliably with an FDM printer. For the reasons I decided against the cheap controller extension cables.
 
