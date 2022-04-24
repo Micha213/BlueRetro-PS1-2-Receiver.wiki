@@ -1,21 +1,34 @@
 For the PS1/2 BlueRetro receiver you need the following things:
 
-* Blue Retro PS1/2 PCB - see how to order PCB *link*
-* components for the PCB
-* PS2 controller plug
-* 3d printed case - see 3d printed case *link*
-* 4 screws M2x10 *link*
-* 4 nuts M2 *link*
-* USB to UART Converter - see flashing PCB *link*
-* SOIC8 test clip (optional)- see flashing PCB *link*
+* Blue Retro PS1/2 PCB - see [**How to order PCB**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/How-to-order-PCB)
+* components for the PCB - see below
+* PS2 controller plug - see below
+* 3d printed case - see [**3d printed case**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/3d-printed-case)
+* 4 screws M2x10 - [**ebay**](https://www.ebay.de/itm/182045194044?hash=item2a62bd373c:g:6DYAAOSwL5BZxiX5)
+* 4 nuts M2 - [**ebay**](https://www.ebay.de/itm/182177192506?hash=item2a6a9b5a3a:g:jBwAAOSw3pVZxjC4)
+* USB to UART Converter - [**ebay**](https://www.ebay.de/itm/401092508083?hash=item5d62f9f9b3:g:2aQAAOSw0kNXhzR7) - see [**Flash PCB**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Flash-PCB)
+* SOIC8 test clip (optional) - [**ebay**](https://www.ebay.de/itm/232540550633?hash=item36247f35e9:g:UKkAAOSwAHtZ9E-x) - see [**Flash PCB**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Flash-PCB)
 
-### Components:
+### Components for PCB:
 This is the list of components required for the PCB.
 If you ordered the boards without assembly, you need all the components.
 If you have had the boards assembled by JLCPCB, you do not have to order the components marked with PCB Assembly.
-### BOM for the PCB:
-*With links to lcsc.com, aliexpress, ebay etc.*
 
+### BOM:
+
+Designation|Component|Footprint|Quantities|PCB Assembly|Link
+-----------|---------|---------|----------|------------|----
+U1 | ESP32-WROOM-32 | - | 1 | no | [*link*](https://lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-WROOM-32E-4MB_C701341.html)
+U2 | LDO 1117-3.3V | SOT-223 | 1 | yes | [*link*](https://lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.html)
+C1, 2 | Ceramic Cap 10µF/16V | 0805 | 2 | yes | *link*
+C3 | Ceramic Cap 0.1µF | 0805 | 1 | yes | *link*
+C4, 5 | Ceramic Cap 1nF | 0603 | 1 | yes | *link*
+R1, 2 | Resistor 10K | 0603 | 2 | yes | [*link*](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.html)
+R3, 4 | Resistor between 1-5K | 0603 | 2 | yes | [*link*](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.html)
+red | LED red diffuse 3mm | THT | 1 | no | [*link*](https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_XINGLIGHT-XL-304SURD_C2895471.html)
+blue | LED blue diffuse 3mm | THT | 1 | no | [*link*](https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_XINGLIGHT-XL-304UBD_C2895475.html)
+EN | 3x4mm Tactile Push Button | SMD 2 Pin | 1 | no | [*link*](https://de.aliexpress.com/item/32873382894.html?spm=a2g0o.cart.0.0.2e483c00eyzPSU&mp=1&gatewayAdapt=glo2deu)
+BOOT | 4,5x4,5x7mm right angle Push Button | THT 3 PIN | 1 | no | [*link*](https://de.aliexpress.com/item/1005003664815627.html?spm=a2g0o.cart.0.0.11273c00J3IevE&mp=1&gatewayAdapt=glo2deu)
 
 
 Why the plug from an original PS2 controller?
