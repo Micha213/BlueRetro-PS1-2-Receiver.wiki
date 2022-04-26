@@ -4,7 +4,7 @@
 
 In this wiki you will find all the information you need to build a BlueRetro PS1/2 bluetooth receiver yourself.
 
-Please read all the steps carefully as there are some important things to note. For example when ordering the circuit board or when connecting the power supply to the PS connector.
+Please read all the steps carefully as there are some important things to note. For example when ordering the circuit board or when connecting the power pin from the PS plug.
 
 
 The assembly should not be too difficult, but you should have some experience in soldering and handling electronics. I have tried to document all important information here in the wiki in detail.
