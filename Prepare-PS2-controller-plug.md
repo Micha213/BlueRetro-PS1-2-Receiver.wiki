@@ -35,4 +35,4 @@ When the pin is out, the hardest thing is done. Now remove the old wire, solder 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/p12.jpg)
 
 The wire only has to be exchanged for the 8V power pin. The wires for GND + Shield (also GND) are thick enough and the thin wires are not a problem for the data lines.
-The new wire should have a diameter of ??? be enough.
+A cable cross-section of 0.14 mm² should be sufficient for the new cable.
