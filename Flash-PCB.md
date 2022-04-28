@@ -13,7 +13,7 @@ This works best by disassembling the clip. To do this, slide the stick out on th
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite3.jpg)
 
-You can then rework the marked areas with a flat file. Not much needs to be sanded away. Put the clip back together in between and test how far it closes. When the front contacts almost touch, that's enough.
+You can then rework the area shown with a flat file. Not much needs to be sanded away. Put the clip back together in between and test how far it closes. When the front contacts almost touch, that's enough.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite4.jpg)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite5.jpg)
