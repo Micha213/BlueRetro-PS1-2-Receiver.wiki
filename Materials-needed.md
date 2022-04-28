@@ -29,7 +29,7 @@ R3, 4 | Resistor between 1-5K | 0603 | 2 | yes | [*link*](https://lcsc.com/produ
 red | LED red diffuse 3mm | THT | 1 | no | [*link*](https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_XINGLIGHT-XL-304SURD_C2895471.html)
 blue | LED blue diffuse 3mm | THT | 1 | no | [*link*](https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_XINGLIGHT-XL-304UBD_C2895475.html)
 EN | 3x4mm Tactile Push Button | SMD 2 Pin | 1 | no | [*link*](https://de.aliexpress.com/item/32873382894.html?spm=a2g0o.cart.0.0.2e483c00eyzPSU&mp=1&gatewayAdapt=glo2deu)
-BOOT | 4,5x4,5x7mm right angle Push Button | THT 3 PIN | 1 | no | [*link*](https://de.aliexpress.com/item/1005003664815627.html?spm=a2g0o.cart.0.0.11273c00J3IevE&mp=1&gatewayAdapt=glo2deu)
+BOOT | 4,5x4,5 x 8mm right angle Push Button | THT 3 PIN | 1 | no | [*link*](https://de.aliexpress.com/item/1005003664815627.html?spm=a2g0o.cart.0.0.11273c00J3IevE&mp=1&gatewayAdapt=glo2deu)
 
 
 ***
