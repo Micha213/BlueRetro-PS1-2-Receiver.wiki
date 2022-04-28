@@ -13,7 +13,7 @@ The THT button (BOOT), the SMD button (EN) and the two 3mm LEDs shouldn't cause 
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Build%20PCB/build3.jpg)
 
-The legs of the LEDs can be bent by 90° quite close to the housing. Observe polarity! Make sure the button and LEDs are soldered straight and flat to the board so the front panel will fit.
+The legs of the LEDs can be bent by 90° quite close to the housing. Observe polarity! The long leg goes in the hole with the + mark. Make sure the button and LEDs are soldered straight and flat to the board so the front panel will fit.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Build%20PCB/build4.jpg)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Build%20PCB/build5.jpg)
