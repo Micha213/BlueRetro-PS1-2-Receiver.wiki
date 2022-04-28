@@ -2,14 +2,25 @@
 
 For this project I chose the SOICbite as the programming interface. It saves a lot of space and I really like the idea.
 
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite1.jpg)
+
 To use these you need a SOIC8 test clip. These can be found very cheaply on ebay, aliexpress and co.
 Unfortunately the clip cannot be used as is as the clip does not close far enough to make contact. Therefore, the clip has to be processed a bit by grinding away some plastic on the inside. 
 
-This works best by disassembling the clip. To do this, slide the stick out on the side. You can then rework the marked areas with a flat file. Not much needs to be sanded away. Put the clip back together in between and test how far it closes. When the front contacts almost touch, that's enough.
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite2.jpg)
 
-Finally, solder a couple of Dupont wire to the back of the clip. Normally four wire are sufficient for VIN, RXD, TXD and GND. On the other side you can also connect IO0 and EN if you want to operate the BOOT and EN button externally. Since these are also on the circuit board, you do not have to connect them.
+This works best by disassembling the clip. To do this, slide the stick out on the side. 
 
-Note the pin assignment of the SOICbite on the circuit board and it is best to mark the first pin on the clip.
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite3.jpg)
+
+You can then rework the marked areas with a flat file. Not much needs to be sanded away. Put the clip back together in between and test how far it closes. When the front contacts almost touch, that's enough.
+
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite4.jpg)
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite5.jpg)
+
+Finally, solder a couple of Dupont wire to the back of the clip. Normally four wire are sufficient for VIN, RXD, TXD and GND. On the other side you can also connect IO0 and EN if you want to operate the BOOT and EN button externally. Since these are also on the circuit board, you do not have to connect them. Note the pin assignment of the SOICbite on the circuit board and it is best to mark the first pin on the clip.
+
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/bite6.jpg)
 
 More information can be found here:
 
@@ -21,7 +32,7 @@ More information can be found here:
 
 If you don't want to buy a SOIC8 test clip, you can also temporarily solder four Dupont cables to the contacts (VIN, RXD, TXD and GND) for programming.
 
-
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/wires1.jpg)
 
 ### ESP32 flash mode:
 
