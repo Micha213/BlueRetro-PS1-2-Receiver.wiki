@@ -16,7 +16,7 @@ The following components are required for the PCB. If you order the boards assem
 
 Designation|Component|Footprint|Quantities|PCB Assembly|Link
 -----------|---------|---------|----------|------------|----
-U1 | ESP32-WROOM-32 | SMD38 | 1 | no | [*link*](https://lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-WROOM-32E-4MB_C701341.html)
+U1 | ESP32-WROOM-32 (4MB) | SMD38 | 1 | no | [*link*](https://lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-WROOM-32E-4MB_C701341.html)
 U2 | LDO 1117-3.3V | SOT-223 | 1 | yes | [*link*](https://lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.html)
 C1, 2 | Ceramic Cap 10µF/16V | 0805 | 2 | yes | [*link*](https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics-GRM21BR61H106KE43L_C440198.html)
 C3 | Ceramic Cap 0.1µF | 0805 | 1 | yes | [*link*](https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0805KRX7R9BB104_C49678.html)
