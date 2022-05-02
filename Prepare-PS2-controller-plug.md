@@ -44,8 +44,12 @@ A cable cross-section of 0.14 mm² should be sufficient for the new cable.
 
 There are different variants of the plug. If your plug doesn't have a plastic bar like this, pulling the pin out is a little more difficult since you have no way of releasing the latch. The pin therefore sits a lot tighter.
 
+*Image 1*
 
 I pulled the pin out by placing a small flat head screwdriver on the back of the pin and then edging it up. Pulled the cable at the same time. It takes a lot of force and the plastic will bend. That's not too bad, just press it down again afterwards.
 
+*Image 2*
 
 Alternatively, you can use a Dremel to mill away some plastic at the top and bottom of the pin. So that you can grab the pin with needle-nosed pliers.
+
+*Image 3*
