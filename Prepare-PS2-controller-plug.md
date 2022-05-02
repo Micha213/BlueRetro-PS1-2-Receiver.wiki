@@ -19,6 +19,8 @@ The diameter of the wire is sufficient to supply the controller with power. Howe
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/p06.png)
 
 In order to solder a new wire to the power pin (8V), you should remove the pin. To do this, first remove the plastic bar that holds the pins in place. You can carefully pry it up with a flat screwdriver.
+**If your plug does not have such a plastic bar, see Type 2 plugs: *link***
+
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/p07.jpg)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/p08.jpg)
@@ -36,3 +38,14 @@ When the pin is out, the hardest thing is done. Now remove the old wire, solder 
 
 The wire only has to be exchanged for the 8V power pin. The wires for GND + Shield (also GND) are thick enough and the thin wires are not a problem for the data lines.
 A cable cross-section of 0.14 mm² should be sufficient for the new cable.
+
+
+### Type 2 plug:
+
+There are different variants of the plug. If your plug doesn't have a plastic bar like this, pulling the pin out is a little more difficult since you have no way of releasing the latch. The pin therefore sits a lot tighter.
+
+
+I pulled the pin out by placing a small flat head screwdriver on the back of the pin and then edging it up. Pulled the cable at the same time. It takes a lot of force and the plastic will bend. That's not too bad, just press it down again afterwards.
+
+
+Alternatively, you can use a Dremel to mill away some plastic at the top and bottom of the pin. So that you can grab the pin with needle-nosed pliers.
