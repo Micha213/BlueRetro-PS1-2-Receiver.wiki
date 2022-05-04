@@ -15,8 +15,8 @@ The circuit board can be ordered from the manufacturer of your choice. In the fo
 1. Download the “Gerber_PCB_BlueRetro vXXX.zip” file from the “Gerber” folder.
 2. Go to [JLCPCB](https://www.jlcpcb.com) and upload the Gerber file.
 3. Most settings can be left as they are. But make sure that the PCB thickness is 1.6mm!
-4. Click on “specify a location” in the row “Remove Order Number”. This defines where JLCPCB should place its order number. I recommend to choose on the back of the front panel. So it could not accidently override the text on the front panel. 
-5. Choose the color of the PCB. I recommend black.
+4. Choose the color of the PCB. I recommend black.
+5. Click on “specify a location” in the row “Remove Order Number”. This defines where JLCPCB should place its order number. The order number will then end up on the back of the front panel at the location marked "JLCJLCJLCJLC". So it could not accidently override the text on the front panel. 
 6. Click on “add to cart” and complete the order.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/How%20to%20order%20PCB/pcb1.png)
