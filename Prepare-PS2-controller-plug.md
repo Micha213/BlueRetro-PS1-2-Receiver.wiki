@@ -50,7 +50,7 @@ There are different variants of the plug. If your plug doesn't have a removable 
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/3d%20printed%20case/plug.jpg)
 
-I pulled the pin out by placing a small flat head screwdriver on the back of the pin, prying it up and pulling the cable at the same time. It takes a lot of force and the plastic will bend. That's not that bad, just press it back down afterwards.
+I pulled the pin out by placing a small flat head screwdriver on the back of the pin, levering it up and pulling the cable at the same time. It takes a lot of force and the plastic will bend. That's not that bad, just press it back down afterwards.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/t1.jpg)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/t2.jpg)
