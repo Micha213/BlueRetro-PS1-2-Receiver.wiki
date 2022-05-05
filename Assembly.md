@@ -5,8 +5,9 @@ Have you swapped the cable for the 8V line on the PS2 connector? If not, look he
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Assembly/a1.jpg)
 
 Before you solder the connector cables to the circuit board, you should put the circuit board together with the attached front panel and the connector in the lower housing part. 
-The order of the solder pads matches the order of the cables. Only the middle cable for 3.6V remains free and is not used. This can simply be cut off.
+The order of the solder pads matches the order of the cables. **Only the middle cable for 3.6V remains free and is not used. This can simply be cut off.**
 
+![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/p06.png)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Assembly/a2.jpg)
 
 There is not much space for cables in the housing, so the cables should be cut to the appropriate length and soldered on. 
