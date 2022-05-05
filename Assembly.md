@@ -7,6 +7,8 @@ Have you swapped the cable for the 8V line on the PS2 connector? If not, look he
 Before you solder the connector cables to the circuit board, you should put the circuit board together with the attached front panel and the connector in the lower housing part. 
 The order of the solder pads matches the order of the cables. **Only the middle cable for 3.5V is not used. This can simply be cut off.** Pin 8 (INT) is also not assigned on the plug and remains free.
 
+There are two pads for GND on the board.  One is for the GND wire from the connector.  The second is for the cable shield.  This can optionally be soldered as an additional GND connection.
+
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Prepare%20PS2%20controller%20plug/p06.png)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Assembly/a2.jpg)
 
