@@ -40,6 +40,9 @@ The board does not have an auto program circuit like some ESP32 dev boards have.
 Connect the board to the USB to UART converter and connect it to the PC. Note that RXD from the board must be connected to TXD from the programmer and otherwise. When the board is powered, press and hold the BOOT button and then press the EN button once to reset the ESP32. Keep the BOOT button pressed for 2-3 seconds after the reset before releasing it. The ESP32 is now in programming mode and can be flashed.
 The two buttons for Reset (EN) and BOOT (IO0) are also connected on the other side of the SOICbite interface. You can also operate them externally or even connect them externally to an auto program circuit.
 
-For more information on flashing the firmware please see the BlueRetro page:
-
+The firmware only needs to be flashed once via USB. Future updates can be made via the web Bluetooth interface (OTA FW update). For detailed instructions on flashing the firmware, see the BlueRetro Wiki:
 [BlueRetro DIY Build Instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-DIY-Build-Instructions)
+
+The current BlueRetro firmware is available here:
+[BlueRetro releases](https://github.com/darthcloud/BlueRetro/releases)
+
