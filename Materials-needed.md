@@ -41,7 +41,7 @@ Also there are so many PS2 Controllers out there (thanks to the success of the P
 
 I can't say for sure whether the plugs from the original PS1 controllers will also fit. But I can imagine that they could fit. I am very grateful for information about this.
 
-### 
+### Controller plug form Aliexpress
 
 On Aliexpress I found some usable PS controller plugs. They are not as good quality as the original plugs, but better than the cheap controller extensions: [**ali controller plugs**](https://aliexpress.com/item/1005004022772707.html)
 The connectors with the straight pins should be used (180 degrees).
