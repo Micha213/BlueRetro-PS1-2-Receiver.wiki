@@ -45,9 +45,9 @@ The two buttons for Reset (EN) and BOOT (IO0) are also connected on the other si
 
 **For detailed instructions on flashing the firmware, look at the BlueRetro Wiki page:**
 
-[BlueRetro DIY Build Instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-DIY-Build-Instructions)
-
 [Flashing firmware Windows 10](https://github.com/darthcloud/BlueRetro/wiki/Flashing-firmware-Windows-10)
+
+[Flashing instructions for Linux/macOS](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-DIY-Build-Instructions)
 
 The firmware only needs to be flashed once via USB. Future updates can be made via the web Bluetooth interface (OTA FW update). 
 
