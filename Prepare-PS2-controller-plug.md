@@ -47,6 +47,7 @@ The wire only need to be replaced for the 8V power pin. The wires for GND + Shie
 ### Type 2 plug:
 
 There are different variants of the plug. If your plug doesn't have a removable plastic bar like the one above, pulling out the pin is a bit more difficult as you don't have a way to loosen the attachment. The pin therefore sits much tighter.
+**The following written applies to the two connectors marked 2 and 3 in the picture.**
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/3d%20printed%20case/plug.jpg)
 
