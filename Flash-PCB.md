@@ -34,6 +34,8 @@ If you don't want to buy a SOIC8 test clip, you can also temporarily solder four
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Flash%20PCB/wires1.jpg)
 
+***
+
 ### ESP32 flash mode:
 
 The board does not have an auto program circuit like some ESP32 dev boards have. Therefore you have to trigger the programming mode of the ESP32 yourself with the two buttons.
