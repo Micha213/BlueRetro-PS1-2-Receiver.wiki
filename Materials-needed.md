@@ -3,6 +3,7 @@ For the PS1/2 BlueRetro receiver you need the following things:
 * Blue Retro PS1/2 PCB - see [**How to order PCB**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/How-to-order-PCB)
 * components for the PCB - see below
 * PS2 controller plug - see below
+* *alternatively* controller plug from Aliexpress - example: [**ali**](https://aliexpress.com/item/1005004022772707.html)
 * 3d printed case - see [**3d printed case**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/3d-printed-case)
 * 4 screws M2x10 - example: [**ebay**](https://www.ebay.de/itm/182045194044?hash=item2a62bd373c:g:6DYAAOSwL5BZxiX5)
 * 4 nuts M2 - example: [**ebay**](https://www.ebay.de/itm/182177192506?hash=item2a6a9b5a3a:g:jBwAAOSw3pVZxjC4)
