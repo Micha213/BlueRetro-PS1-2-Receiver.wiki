@@ -33,7 +33,7 @@ BOOT | 4,5x4,5 x 8mm right angle Push Button | THT 3 PIN | 1 | no | [*link*](htt
 ***
 
 
-### Why the plug from an original PS2 controller? Why not a cheap cable extension from Aliexpress? Why not XY 3-party controllers?
+### Why the plug from an original PS2 controller? Why not a cheap cable extension? Why not XY 3-party controllers?
 
 I've tried many options like cable extensions from Aliexpress or other 3rd party controllers for the receiver. Unfortunately, the quality of all those plugs is rather poor. In addition, the way the plug is mechanically held in the housing is completely different and the housing has to be adapted for this. This cannot be implemented stable and reliable with a FDM printer. Because of this reasons I decided to not use the cheap controller extension cables.
 
@@ -41,5 +41,7 @@ Also there are so many PS2 Controllers out there (thanks to the success of the P
 
 I can't say for sure whether the plugs from the original PS1 controllers will also fit. But I can imagine that they could fit. I am very grateful for information about this.
 
-On Aliexpress I found some usable PS controller plugs. They are not as good quality as the original plugs, but better than the cheap controller extensions. [**ali controller plugs**](https://aliexpress.com/item/1005004022772707.html)
+### 
+
+On Aliexpress I found some usable PS controller plugs. They are not as good quality as the original plugs, but better than the cheap controller extensions: [**ali controller plugs**](https://aliexpress.com/item/1005004022772707.html)
 The connectors with the straight pins should be used (180 degrees).
