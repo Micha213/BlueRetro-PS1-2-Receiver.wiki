@@ -5,13 +5,13 @@ In the **"Case"** directory you will find the files **"BlueRetro2_PS1_bottom_Ali
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Ali%20controller%20plug/Ali1.jpg)
 
-It is best to pre-tin the connector contacts with some solder. If the contacts do not accept solder, grind the surface of the contacts a little. Then the solder should hold.
+It is best to pre-tin the connector pins with some solder. If the pins do not accept solder, grind the surface of the pins a little. Then the solder should hold.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Ali%20controller%20plug/Ali2.jpg)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Ali%20controller%20plug/Ali3.jpg)
 
-Insert the PCB together with the attached front panel and the controller plug in the lower part of the housing. The arrangement of the solder pads corresponds the arrangement of the pins from the controller plug. **Note that the contact for INT and 3.5V are not connected and remain free.** The rest can be connected using the diagram. For power supply 8V and GND cables with sufficient thickness should be used.
-Connect one contact after the other and make sure that the lines are positioned so that they are not later pinched by the housing.
+Insert the PCB together with the attached front panel and the controller plug in the lower part of the housing. The arrangement of the solder pads corresponds the arrangement of the pins from the controller plug. **Note that the pins for INT and 3.5V are not connected and remain free.** The rest can be connected using the diagram. For power supply 8V and GND wire with sufficient thickness should be used.
+Connect one pin after the other and make sure that the wires are positioned so that they are not later pinched by the housing.
 
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Ali%20controller%20plug/Ali4.jpg)
 ![](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/blob/main/Images%20for%20wiki/Ali%20controller%20plug/Ali5.jpg)
