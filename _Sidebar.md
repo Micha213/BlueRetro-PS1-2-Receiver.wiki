@@ -10,3 +10,4 @@
 * [**3d printed case**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/3d-printed-case)
 * [**Assembly**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Assembly)
 * [**Ali controller plug**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Ali-controller-plug)
+* [**Troubleshooting**](https://github.com/Micha213/BlueRetro-PS1-2-Receiver/wiki/Troubleshooting)
